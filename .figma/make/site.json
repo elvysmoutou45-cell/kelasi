@@ -1,0 +1,10 @@
+{
+  "description": "Kelasi helps Congolese schools manage grades, attendance and announcements while giving families a simple way to track children’s progress and download report cards.",
+  "robots": {
+    "index": false
+  },
+  "accessibility": {
+    "addBypassLinks": false,
+    "ignoreReducedMotion": false
+  }
+}
